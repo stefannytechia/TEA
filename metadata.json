@@ -1,0 +1,6 @@
+{
+  "name": "Portal TEA",
+  "description": "Portal e guias de apoio baseados em evidências para o Transtorno do Espectro Autista (TEA), com recursos de comunicação funcional, inclusão e desenvolvimento motor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

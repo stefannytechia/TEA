@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", sans-serif;
+}
+
+/* Custom styles for high contrast or accessibility toggles if needed */
+.high-contrast {
+  filter: contrast(1.2) saturate(1.1);
+}
+
+.high-contrast-mode {
+  background-color: #0b0f19 !important;
+  color: #ffffff !important;
+}
+
+.high-contrast-mode .bg-white {
+  background-color: #1a202c !important;
+  border-color: #ffd700 !important;
+  color: #ffffff !important;
+}
+
+.high-contrast-mode .text-gray-900,
+.high-contrast-mode .text-gray-800,
+.high-contrast-mode .text-gray-700,
+.high-contrast-mode .text-slate-800,
+.high-contrast-mode .text-slate-900 {
+  color: #ffffff !important;
+}
+
+.high-contrast-mode .text-gray-600,
+.high-contrast-mode .text-gray-500,
+.high-contrast-mode .text-slate-600,
+.high-contrast-mode .text-slate-500 {
+  color: #e2e8f0 !important;
+}
+
+.high-contrast-mode .bg-slate-50,
+.high-contrast-mode .bg-gray-50,
+.high-contrast-mode .bg-slate-100 {
+  background-color: #1a202c !important;
+}
+
+.high-contrast-mode button,
+.high-contrast-mode select,
+.high-contrast-mode input,
+.high-contrast-mode textarea {
+  border: 2px solid #ffd700 !important;
+  color: #ffffff !important;
+  background-color: #0b0f19 !important;
+}
+
+.text-scale-1 .text-base { font-size: 1rem; }
+.text-scale-2 .text-base { font-size: 1.15rem; }
+.text-scale-2 .text-lg { font-size: 1.3rem; }
+.text-scale-2 .text-2xl { font-size: 1.75rem; }
+.text-scale-3 .text-base { font-size: 1.3rem; }
+.text-scale-3 .text-lg { font-size: 1.5rem; }
+.text-scale-3 .text-2xl { font-size: 2.1rem; }
+
